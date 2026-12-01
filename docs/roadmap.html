@@ -168,6 +168,10 @@
                     <main>
                         <h1 id="roadmap"><a class="header" href="#roadmap">Roadmap</a></h1>
 <ul>
+<li>iterate on docs to update any conceptual or terminological changes, streamline flow, and track which areas of code much be altered to reconcile with docs.</li>
+<li>rename <code>Store</code>/<code>store</code> -&gt; <code>Vault</code>/<code>vault</code></li>
+<li>CI caching cleanup: consolidate <code>ci.yaml</code>+<code>gh-caching.yml</code>+<code>nix-cache.sh</code> into a single <code>qaci.yaml</code>-driven flow w/ <code>ghci-tool.sh</code> for LIFO hook cleanup (see branch <code>ci-caching-cleanup</code>)</li>
+<li>produce a <code>v0.1</code> MVP release design/roadmap which rips out <code>derive</code> system altogether to make a complete and working data model first.</li>
 <li><code>derive</code> hostapi call.
 <ul>
 <li>introduce <code>sequence</code> std guest.</li>
@@ -177,7 +181,6 @@
 <li>planset concurrency support</li>
 <li>ipfs store</li>
 <li>pub/sub</li>
-<li>rebrand</li>
 <li>API docs</li>
 <li>revision control tool MVP</li>
 <li>hostenv</li>
